@@ -25,15 +25,17 @@
             </select>
 
             <label for="unitario">Precio unitario:</label>
-            <input type="text" id="unitario">
+            <p id="unitario"></p>
 
             <label for="cantidad">Cantidad:</label>
             <input type="number" id="cantidad">
+            <p id="subtotal">Subtotal: $0</p>
         </div>
 
 
         <div>
-            <button id="agregar">Agregar al pedido</button>
+            <button type="button" id="agregar">Agregar al pedido</button>
+            <p id="mensaje"></p>
         </div>
 
         <div>
@@ -50,7 +52,7 @@
         </div>
 
         <div>
-            <button id="nuevo">Nuevo pedido</button>
+            <button type="button" id="nuevo">Nuevo pedido</button>
         </div>
     </fieldset>
 
