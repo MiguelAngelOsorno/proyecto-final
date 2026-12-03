@@ -11,14 +11,18 @@
     <fieldset>
         <div>
             <h1>Sistema de pedidos</h1>
+
+            <h3>Compras por encima de $25.000 tienen un descuentro del 5%</h3>
+            <h3>Compras por encima de $50.000 tienen un descuento del 10%</h3>  
+                    
             <h2>Registrar productos</h2>
 
             <label for="producto">Producto:</label>
             <select name="producto" id="producto">
                 <option value="">Seleccione un producto</option>
                 <option value="arroz">Arroz</option>
-                <option value="azucar">Azucar</option>
-                <option value="Sal">Sal</option>
+                <option value="azucar">Azúcar</option>
+                <option value="sal">Sal</option>
                 <option value="aceite">Aceite</option>
                 <option value="quesito">Quesito</option>
                 <option value="frutiño">Frutiño</option>
@@ -29,7 +33,7 @@
 
             <label for="cantidad">Cantidad:</label>
             <input type="number" id="cantidad">
-            <p id="subtotal">Subtotal: $0</p>
+            <p id="subtotal"></p>
         </div>
 
 
