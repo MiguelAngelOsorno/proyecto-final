@@ -61,6 +61,8 @@ select, input {
     border: 1px solid var(--borde-input);
     border-radius: 4px;
     font-size: 1rem;
+    background-color: var(--fondo-suave);
+    color: var(--texto-principal);
 }
 
 input[readonly] {
