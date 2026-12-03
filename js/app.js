@@ -76,7 +76,7 @@ function CalcularPrecioProducto(){
 
 function validarSubtotal(){
 
-    if (cantidad.value > 0) {
+    if (cantidad.value > 0 && Number(cantidad.value) === parseInt(cantidad.value)) {
         let AntPrecio = Number(unitario.textContent.replace("$", ""));
 
         let cantidadProducto = Number(cantidad.value);
@@ -85,7 +85,7 @@ function validarSubtotal(){
 
         subtotal.textContent = `Subtotal: $${resultado}`;
     } else {
-        subtotal.textContent = "La cantidad debe ser mayor a 0";
+        subtotal.textContent = "La cantidad debe ser mayor a 0 y un numero entero";
     }
 }
 
@@ -105,6 +105,10 @@ function agregarProducto() {
 
     if (Number(cantidad.value) <= 0) {
         mensaje.textContent = "La cantidad debe ser mayor a 0";
+        return;
+    }
+    if (Number(cantidad.value) !== parseInt(cantidad.value)) {
+        mensaje.textContent = "La cantidad debe ser un número entero";
         return;
     }
     mensaje.textContent = "";
