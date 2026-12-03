@@ -133,13 +133,11 @@ function agregarProducto() {
 
 function mostrarPedido() {
     let filas = "";
-    let totalUnidades = 0;
-    let subtotalGeneral = 0;
+
 
     for (let i = 0; i < pedido.length; i++) {
         const item = pedido[i];
-        totalUnidades += item.cantidad;
-        subtotalGeneral += item.subtotal;
+
 
         filas +=
             "<tr>" +
